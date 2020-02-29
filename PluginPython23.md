@@ -2,6 +2,7 @@ If you want to move your plugin from Python2 to Pyhton 3, be aware of the follow
 
 # __init.py__
 ```
+__plugin_name__ = "Your Plugin"
 __plugin_pythoncompat__ = ">=2.7,<4"
 ```
 
