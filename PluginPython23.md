@@ -14,3 +14,4 @@ compatibility:
 
 # Python 3 stuff
 - Method ```.has_key``` of dictionary is not available any more: https://docs.python.org/3.1/whatsnew/3.0.html#builtins
+- Import Py2 ```import utility``` Py3 ```from octoprint_DryRun import utility```
