@@ -1,0 +1,29 @@
+#OctoPi
+Link: https://github.com/guysoft/OctoPi/
+
+# Start & Stop
+## HAProxy
+````
+sudo /etc/init.d/haproxy restart
+`````
+## OctoPrint Server
+Some start/stop commands
+```
+~/oprint/bin/octoprint server
+
+sudo service octoprint restart
+
+sudo service octoprint stop
+
+~/oprint/bin/octoprint server --debug
+
+```
+
+# Status
+```
+netstat -tulpen
+ps -ef | grep haproxy
+-> at minimum three lines result
+
+ps -ef | grep octoprint
+```
