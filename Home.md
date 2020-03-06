@@ -16,6 +16,9 @@ This wiki covers the following topics (no special order):
 * [Distribute Plugin](DistributePlugin)
 * [Plugin Download Counter](DownloadCounter)
 
+## OctoPi
+* [Tipps & Tricks](OctoPiTipps)
+
 ## GitHub
 * [Global/Local Repository Settings](GitHubRepositorySettings)
 ### GitHub Polls (https://app.gh-polls.com/)
