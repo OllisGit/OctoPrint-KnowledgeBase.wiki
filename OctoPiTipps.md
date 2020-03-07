@@ -3,8 +3,12 @@ Link: https://github.com/guysoft/OctoPi/
 
 # Start & Stop
 ## HAProxy
-````
+```
 sudo /etc/init.d/haproxy restart
+```
+Config location:
+```
+/etc/haproxy/haproxy.cfg
 `````
 ## OctoPrint Server
 Some start/stop commands
