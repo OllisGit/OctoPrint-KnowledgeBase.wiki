@@ -40,6 +40,7 @@ open your browser and verify the plugin-description: http://127.0.0.1:4000/
 compatibility:
   python: ">=2.7,<4"
   octoprint:
-  - 1.3.10+
+  - 1.3.10
+  - 1.4.0
 ```
 
