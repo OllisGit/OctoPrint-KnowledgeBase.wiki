@@ -19,7 +19,7 @@ git push --force
 Message: ```This branch is even with OctoPrint:gh-pages```
 
 * Modify/Add new Plugin-Description
-e.g. ```/plugins.octoprint.org/_plugins/DeleteAfterPrint.md```
+e.g. ```/plugins.octoprint.org/_plugins/YourPlugin.md```
 
 * Build/Test your plugin description with 
 ```
@@ -28,9 +28,18 @@ bundle
 
 bundle exec jekyll serve
 
-http://127.0.0.1:4000/
+open your browser and verify the plugin-description: http://127.0.0.1:4000/
 ```
 
 * Commit/Push changes to your repository
 
 * Create Merge Request
+
+# Important content of ```YourPlugin.md```
+```
+compatibility:
+  python: ">=2.7,<4"
+  octoprint:
+  - 1.3.10+
+```
+
