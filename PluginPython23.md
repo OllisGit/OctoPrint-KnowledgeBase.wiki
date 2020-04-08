@@ -16,6 +16,15 @@ compatibility:
 - Method ```.has_key``` of dictionary is not available any more: https://docs.python.org/3.1/whatsnew/3.0.html#builtins
 - Import Py2 ```import utility``` Py3 ```from octoprint_DryRun import utility```
 
+## Workaround for import-handling
+```
+import sys
+is_py2 = sys.version[0] == '2'
+if is_py2:
+    import Queue as queue
+else:
+    import queue as queue
+```
 
 # Octolapse.gcode_parser changes
 ## unicode vs str
