@@ -15,6 +15,7 @@ This wiki covers the following topics (no special order):
 * [Event System](EventSystem)
 * [Distribute Plugin](DistributePlugin)
 * [Plugin Download Counter](DownloadCounter)
+* [OctoPrint Contribution](OctoPrint-Contribution)
 
 ## OctoPi
 * [Tipps & Tricks](OctoPiTipps)
