@@ -241,6 +241,8 @@ function showDialog(dialogId, confirmFunction){
 ```
 # FontAwesome-Picker
 ```
+Add assets to get_assets(): "js/fontawesome-iconpicker.js", "css/fontawesome-iconpicker.min.css"
+
 IconPicker
 <div class="input-prepend input-block-level">
   <span class="add-on" style="width: 25px;"><i class="fa-lg" data-bind="css: mySelectedIcon"></i></span>
