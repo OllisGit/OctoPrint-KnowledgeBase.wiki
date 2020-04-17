@@ -1,5 +1,4 @@
-TODO Screenshot
-
+![Reset-Buttons](https://github.com/OllisGit/OctoPrint-KnowledgeBase/blob/master/RESET2020-04-17%2017-22-05.png?raw=true)
 # Steps needed
 1) Copy `ResetSettingsUtils.js` from one of my Repositories to `static/js/`
 2) Include `ResetSettingsUtils.js` to `def get_assets(self)`
