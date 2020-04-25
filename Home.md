@@ -3,7 +3,7 @@
 This wiki covers the following topics (no special order):
 ## OctoPrint
 * [Setup IDE](Setup-IDE)
-* [Plugin Template](PluginTemplate) 
+* [Create new Plugin](CreateNewPlugin) 
 * [Plugin Python 2 -> Python 3](PluginPython23)
 * [I18N](I18N)
 * [UI](UI)
