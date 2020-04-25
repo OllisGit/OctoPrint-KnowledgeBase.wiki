@@ -22,6 +22,8 @@ Message: ```This branch is even with OctoPrint:gh-pages```
 e.g. ```/plugins.octoprint.org/_plugins/YourPlugin.md```
 
 * Build/Test your plugin description with 
+
+Make sure Jekyll is installed: https://jekyllrb.com/docs/installation/macos/
 ```
 Only once: 
 bundle
