@@ -32,6 +32,25 @@ bundle exec jekyll serve
 
 open your browser and verify the plugin-description: http://127.0.0.1:4000/
 ```
+OR via Docker
+see .github/workflows/publish-to-github-pages.yml for details.
+
+```
+virtualenv venv-3
+source venv-3/bin/activate
+
+cd _build
+pip install -r requirements.txt
+python populate_additional_metadata.py
+
+
+
+docker run --rm --volume="$PWD:/srv/jekyll" --volume="$PWD/vendor/bundle:/usr/local/bundle" --env JEKYLL_ENV=development -p 4000:4000 jekyll/jekyll:3.8 jekyll serve
+
+docker run -p 4000:4000 -v $PWD:/srv/jekyll  jekyll/builder:3.8.6 /bin/bash -c "chmod 777 /srv/jekyll && jekyll build --future"
+
+```
+
 
 * Commit/Push changes to your repository
 
