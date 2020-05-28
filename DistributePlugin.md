@@ -24,6 +24,14 @@ e.g. ```/plugins.octoprint.org/_plugins/YourPlugin.md```
 * Build/Test your plugin description with 
 
 Make sure Jekyll is installed: https://jekyllrb.com/docs/installation/macos/
+
+Ruby-Version: 2.6.0
+Use ```rvm ruby-2.6.0```
+
+Jekyll-Version:
+
+
+
 ```
 Only once: 
 bundle
