@@ -500,6 +500,7 @@ def post_snapshot(self):
 
 # UI Libraries used by OctoPrint V1.3.10
 * [Bootstrap 2.3.2](https://getbootstrap.com/2.3.2/scaffolding.html#gridSystem)    
+* [Knockout 3.4.0](http://knockoutjs.com/)    
 * [Fontawsome 3.2](https://fontawesome.com/v3.2.1/examples/)
 * JQuery 2.2.4
 * [Lodash 3.10.1](https://lodash.com/docs/3.10.1)
