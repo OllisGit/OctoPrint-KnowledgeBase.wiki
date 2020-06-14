@@ -31,3 +31,30 @@ This wiki covers the following topics (no special order):
 
 ## PeeWee (ORM Framework)
 * Good overview of "relations": https://medium.com/@prabhath_kiran/introduction-to-peewee-and-relations-1c72af26e1b9
+
+## .metadata.json
+### Default analyse values
+```
+        "analysis": {
+            "estimatedPrintTime": 34240.696356702625,
+            "printingArea": {
+                "maxZ": 98.0,
+                "minX": 6.0,
+                "maxX": 156.3,
+                "maxY": 200.0,
+                "minY": 20.0,
+                "minZ": 0.2
+            },
+            "dimensions": {
+                "width": 150.3,
+                "depth": 180.0,
+                "height": 97.8
+            },
+            "filament": {
+                "tool0": {
+                    "volume": 0.0,
+                    "length": 35995.688460000136
+                }
+            }
+        }
+```
