@@ -86,3 +86,8 @@ server:
     startOnceInSafeMode: false
     ...
 ```
+
+# Start in Safe-Mode
+```
+(venv) $ octoprint serve --safe
+```
