@@ -37,3 +37,4 @@ octoprint.plugin.SimpleApiPlugin,
 });
 
 ```
+# TODO ADD INFORMATIONS ABOUT VERSION 2, no need for looping all attributes
