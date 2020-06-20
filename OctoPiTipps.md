@@ -22,6 +22,10 @@ sudo service octoprint stop
 ~/oprint/bin/octoprint server --debug
 
 ```
+#Upload folder
+```
+cd /home/pi/.octoprint/uploads
+```
 
 # Status
 ```
