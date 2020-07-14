@@ -37,7 +37,5 @@ octoprint.plugin.SimpleApiPlugin,
              new ResetSettingsUtilV2(self.pluginSettings).assignResetSettingsFeature(PLUGIN_ID, function(data){
                 // no additional reset function needed in V2
              });
-});
-
+        });
 ```
-# TODO ADD INFORMATIONS ABOUT VERSION 2, no need for looping all attributes
