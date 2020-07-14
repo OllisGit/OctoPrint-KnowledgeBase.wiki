@@ -1,7 +1,7 @@
 ![Reset-Buttons](https://github.com/OllisGit/OctoPrint-KnowledgeBase/blob/master/RESET2020-04-17%2017-22-05.png?raw=true)
 # Steps needed
-1) Copy `ResetSettingsUtils.js` from one of my Repositories to `static/js/`
-2) Include `ResetSettingsUtils.js` to `def get_assets(self)`
+1) Copy `ResetSettingsUtilsV2.js` from one of my Repositories to `static/js/` (always use the latest version)
+2) Include `ResetSettingsUtilsV2.js` to `def get_assets(self)`
 3) Add "reset-action" as API-Call
 ```phyton
 import flask
@@ -28,12 +28,15 @@ octoprint.plugin.SimpleApiPlugin,
 4) Assign default values after reset to the ViewModel in your JavaScript
 ```javascript
         var PLUGIN_ID = "AutostartPrint"; // from setup.py plugin_identifier       
-        // enable support of resetSettings
-        new ResetSettingsUtil().assignResetSettingsFeature(PLUGIN_ID, function(data){
-                                // assign new settings-values // TODO find a more generic way
-                                self.settingsViewModel.settings.plugins.DisplayLayerProgress.showOnNavBar(data.showOnNavBar);
-                                ...
-                                     
+
+        self.onBeforeBinding = function() {
+            // assign current pluginSettings
+            self.pluginSettings = self.settingsViewModel.settings.plugins[PLUGIN_ID];
+
+            // resetSettings-Stuff
+             new ResetSettingsUtilV2(self.pluginSettings).assignResetSettingsFeature(PLUGIN_ID, function(data){
+                // no additional reset function needed in V2
+             });
 });
 
 ```
