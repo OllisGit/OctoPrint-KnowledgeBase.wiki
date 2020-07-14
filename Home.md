@@ -20,6 +20,9 @@ This wiki covers the following topics (no special order):
 ## OctoPi
 * [Tipps & Tricks](OctoPiTipps)
 
+## Git
+Remove latest push: https://ncona.com/2011/07/how-to-delete-a-commit-in-git-local-and-remote/
+
 ## GitHub
 * [Global/Local Repository Settings](GitHubRepositorySettings)
 ### GitHub Polls (https://app.gh-polls.com/)
