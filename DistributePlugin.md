@@ -31,7 +31,6 @@ Use ```rvm ruby-2.6.0```
 Jekyll-Version:
 
 
-
 ```
 Only once: 
 bundle
@@ -56,6 +55,9 @@ python populate_additional_metadata.py
 docker run --rm --volume="$PWD:/srv/jekyll" --volume="$PWD/vendor/bundle:/usr/local/bundle" --env JEKYLL_ENV=development -p 4000:4000 jekyll/jekyll:3.8 jekyll serve
 
 docker run -p 4000:4000 -v $PWD:/srv/jekyll  jekyll/builder:3.8.6 /bin/bash -c "chmod 777 /srv/jekyll && jekyll build --future"
+
+docker run -p 4000:4000 -v $(pwd):/srv/jekyll -v $(pwd)/bundle:/usr/local/bundle jekyll/builder:3.8.6 /bin/bash -c "chmod 777 /srv/jekyll && jekyll build --trace --future --strict_front_matter"
+
 
 ```
 
