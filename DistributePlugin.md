@@ -43,24 +43,25 @@ OR via Docker
 see .github/workflows/publish-to-github-pages.yml for details.
 
 ```
-virtualenv venv-3
-source venv-3/bin/activate
+use python 3.7, if local venv is used, you need to exclude this folder in _config.yml
 
-cd _build
-pip install -r requirements.txt
-python populate_additional_metadata.py
+[setup local venv.  Only once]
+  python -m pip install --user virtualenv   
+  python -m venv venv
+
+  source venv/bin/activate
+  pip install -r .github/scripts/requirements.txt
+  python .github/scripts/validate_front_matter.py --action-output
+
+[optional] add statistic to your local site (Hint: env GITHUB_TOKEN needs to be set)
+  python .github/scripts/populate_additional_metadata.py
+
+docker run -v "$PWD:/srv/jekyll" -v "$PWD/vendor:/usr/local/bundle" -p 4000:4000 jekyll/builder:3.8.6 /bin/bash -c "chmod 777 /srv/jekyll && jekyll serve --trace --future --strict_front_matter"
 
 
-
-docker run --rm --volume="$PWD:/srv/jekyll" --volume="$PWD/vendor/bundle:/usr/local/bundle" --env JEKYLL_ENV=development -p 4000:4000 jekyll/jekyll:3.8 jekyll serve
-
-docker run -p 4000:4000 -v $PWD:/srv/jekyll  jekyll/builder:3.8.6 /bin/bash -c "chmod 777 /srv/jekyll && jekyll build --future"
-
-docker run -p 4000:4000 -v $(pwd):/srv/jekyll -v $(pwd)/bundle:/usr/local/bundle jekyll/builder:3.8.6 /bin/bash -c "chmod 777 /srv/jekyll && jekyll build --trace --future --strict_front_matter"
-
+Browser: http://localhost:4000
 
 ```
-
 
 * Commit/Push changes to your repository
 
