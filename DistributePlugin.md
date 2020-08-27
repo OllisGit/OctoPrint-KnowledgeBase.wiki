@@ -13,7 +13,8 @@ git remote add upstream https://github.com/OctoPrint/plugins.octoprint.org
 
 git fetch upstream
 git checkout gh-pages
-git reset --hard upstream/gh-pages
+git reset --hard upstream/gh-pages 
+   or git pull upstream gh-pages 
 git push --force
 ```
 Message: ```This branch is even with OctoPrint:gh-pages```
