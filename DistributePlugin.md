@@ -22,16 +22,20 @@ Message: ```This branch is even with OctoPrint:gh-pages```
 * Modify/Add new Plugin-Description
 e.g. ```/plugins.octoprint.org/_plugins/YourPlugin.md```
 
-* Build/Test your plugin description with 
+## Build/Test your plugin description with 
 
+You have two options
+1.) install Jekyll locally
+or
+2.) use a docker container
+
+### Jekyll locally
 Make sure Jekyll is installed: https://jekyllrb.com/docs/installation/macos/
 
 Ruby-Version: 2.6.0
 Use ```rvm ruby-2.6.0```
 
 Jekyll-Version:
-
-
 ```
 Only once: 
 bundle
@@ -40,7 +44,9 @@ bundle exec jekyll serve
 
 open your browser and verify the plugin-description: http://127.0.0.1:4000/
 ```
-OR via Docker
+
+
+### via Docker
 see .github/workflows/publish-to-github-pages.yml for details.
 
 ```
