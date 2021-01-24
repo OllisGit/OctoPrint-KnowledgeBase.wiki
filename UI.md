@@ -6,6 +6,7 @@
 - [Available ViewModels](#available-viewmodels)
 - [Hijack Print/Resume-Button](#hijack-printresume-button)
 - [Create Modal-Dialog](#create-modal-dialog)
+- [Unique PopUp](#unique-popup)
 - [Spinning Button](#spinning-button)
 - [FontAwesome-Picker](#fontawesome-picker)
 - [ForEach / ObservableArray](#foreach)
@@ -214,6 +215,24 @@ function showDialog(dialogId, confirmFunction){
             'margin-left': function() { return -($(this).width() /2); }
         });
 }
+```
+
+# Unique PopUp
+Just add a css-class with an id-tag and check if it is already in the page
+```
+        self.showPopUp = function(popupType, popupTitle, message){
+            var title = popupType.toUpperCase() + ": " + popupTitle;
+            var popupId = (title+message).replace(/([^a-z0-9]+)/gi, '-');
+            if($("."+popupId).length <1) {
+                new PNotify({
+                    title: title,
+                    text: message,
+                    type: popupType,
+                    hide: false,
+                    addclass: popupId
+                });
+            }
+        };
 ```
 
 
