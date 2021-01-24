@@ -233,6 +233,11 @@ Just add a css-class with an id-tag and check if it is already in the page
                 });
             }
         };
+
+
+
+Usage:
+self.showPopUp("error", "Damn something wrong", "Please turn off your PC");
 ```
 
 
