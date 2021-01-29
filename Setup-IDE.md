@@ -62,6 +62,7 @@ Working dir:	$ProjectFileDir$
 # Add Virtual Printer
 
 https://docs.octoprint.org/en/master/development/virtual_printer.html
+ATTENTION: Virtual Printer Toolcount = 3
 
 edit in `config.yml`
 ```
