@@ -52,3 +52,6 @@ git commit -m "first commit"
 git remote add origin https://github.com/OllisGit/OctoPrint-SpoolManager.git
 git push -u origin master
 ```
+
+# Usage of release channels
+see https://github.com/cp2004/OctoPrint-Knowledge/blob/main/release-channels.md
