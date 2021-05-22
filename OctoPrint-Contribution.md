@@ -1,6 +1,8 @@
 # Plugin Versioning
 https://www.python.org/dev/peps/pep-0440/#developmental-releases
 
+V1.2.3 or 1.2rc1
+
 Contributions could be done in different formats!
 
 # Documentation
