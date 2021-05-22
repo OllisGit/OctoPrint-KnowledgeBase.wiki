@@ -1,4 +1,7 @@
-Contributions couldbe done in different formats!
+# Plugin Versioning
+https://www.python.org/dev/peps/pep-0440/#developmental-releases
+
+Contributions could be done in different formats!
 
 # Documentation
 The documentation is build with [Sphinx](https://www.sphinx-doc.org/en/master/index.html).
