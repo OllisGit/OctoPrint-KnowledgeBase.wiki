@@ -7,8 +7,7 @@ You need to do the following steps:
 1. Create github-action.yml
 2. Create a RELEASE_TEMPLATE.md
 
-### 
-Create a the followong file ```.github/workflows/github-release-actions.yml``` (filename doesn't matter)
+### 1. Create a the following file ```.github/workflows/github-release-actions.yml``` (filename doesn't matter)
 ```
 ###
 ### Script for:
@@ -49,7 +48,7 @@ jobs:
           prerelease: false
           release_name: V${{ steps.version.outputs.version }}-draft
           tag_name: ${{ steps.version.outputs.version }}-draft
-          body_path: RELEASE_TEMPLATE.md
+          body_path: .github/workflows/RELEASE_TEMPLATE.md
 
       - name: upload master.zip to release
         uses: actions/upload-release-asset@v1
@@ -62,6 +61,25 @@ jobs:
           asset_content_type: application/gzip
 
       - run: echo "🍏 This job's status is ${{ job.status }}."
+```
+
+### 2. Create a the following file ```.github/workflows/RELEASE_TEMPLATE.md```
+```
+## [BugFix]
+- #xxx
+
+## [Enhancement]
+- #xxx
+
+## Counter
+![downloaded](https://img.shields.io/github/downloads/OllisGit/OctoPrint-FilamentManager/xxx/total)
+
+## Support my Efforts
+
+This plugin, as well as my [other plugins](https://github.com/OllisGit/) were developed in my spare time.
+If you like it, I would be thankful about a cup of coffee :)
+
+[![More coffee, more code](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=6SW5R6ZUKLB5E&source=url)
 ```
 
 # Release a plugin in your GitHub-Repository
