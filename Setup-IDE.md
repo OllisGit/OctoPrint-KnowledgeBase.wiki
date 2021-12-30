@@ -51,7 +51,7 @@ Name:			OctoPrint Server
 Script path:		/Users/o0632/0_Projekte/3DDruck/OctoPrint/octoprint_latest/run
 Parameters:		serve --debug
 Python interpreter:	Python 2.7 (venv)
-for Python 3 you need to add an Environment-Variable: LC_ALL=de_DE.utf-8	
+for Python 3 you need to add an Environment-Variable: ;LC_ALL=de_DE.utf-8	
 Working directory:	/Users/o0632/0_Projekte_privat/3DDruck/OctoPrint/octoprint_latest
 
 External tool: Update dependencies
