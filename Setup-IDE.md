@@ -112,6 +112,7 @@ pyenv global 3.7.3
 ~ » python --version
 Python 3.7.3
 
+pip install -U --force-reinstall virtualenv
 pip install virtualenv
 
 ```
