@@ -92,3 +92,25 @@ server:
 ```
 (venv) $ octoprint serve --safe
 ```
+
+# Pre - Condition Setup
+## PyEnv 
+https://github.com/pyenv/pyenv
+```
+brew update
+brew install pyenv
+
+echo 'eval "$(pyenv init --path)"' >> ~/.zprofile
+echo 'eval "$(pyenv init -)"' >> ~/.zshrc
+
+Restart your login session for the changes to profile files to take effect. 
+
+pyenv install 3.7.3
+pyenv global 3.7.3
+
+~ » python --version
+Python 3.7.3
+
+pip install virtualenv
+
+```
