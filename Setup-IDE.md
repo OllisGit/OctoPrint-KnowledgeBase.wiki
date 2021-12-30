@@ -1,4 +1,5 @@
 # Install OctoPrint
+See https://github.com/OllisGit/OctoPrint-KnowledgeBase/wiki/Setup-IDE#pre---condition-setup
 
 http://docs.octoprint.org/en/master/plugins/gettingstarted.html
 https://github.com/foosel/OctoPrint/wiki/Setup-on-Windows
