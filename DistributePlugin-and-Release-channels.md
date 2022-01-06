@@ -1,4 +1,9 @@
-# Offical description
+This page covers two main topics
+- Distribute your plugin to the offical plugin respository: https://plugins.octoprint.org/
+- Use different release channels like: stable, pre-release, in development, etc
+
+# Distribute your plugin
+## Offical description
 https://plugins.octoprint.org/help/registering/
 
 # Short description
