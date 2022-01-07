@@ -38,6 +38,12 @@ New local branch ```git checkout -b topic/newbranch```
 ## PeeWee (ORM Framework)
 * Good overview of "relations": https://medium.com/@prabhath_kiran/introduction-to-peewee-and-relations-1c72af26e1b9
 
+##Sonoff POW (Tasmota)
+Shutdown with delay of 1 minute. Usefull with the Shutdown Plugin
+```
+GET http://192.168.178.38/cm?cmnd=Backlog%20Delay%20600%3BPower%20off
+```
+
 ## .metadata.json
 ### Default analyse values
 ```
