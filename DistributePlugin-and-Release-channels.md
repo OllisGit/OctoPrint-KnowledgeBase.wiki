@@ -1,12 +1,12 @@
 This page covers two main topics
-- Distribute your plugin to the offical plugin respository: https://plugins.octoprint.org/
-- Use different release channels like: stable, pre-release, in development, etc
+- [Distribute your plugin]([#distribute-your-plugin) to the offical plugin respository: https://plugins.octoprint.org/
+- Use different [release channels](#release-channels) like: stable, pre-release, in development, etc
 
 # Distribute your plugin
 ## Offical description
 https://plugins.octoprint.org/help/registering/
 
-# Short description
+## Short description
 * Fork of https://github.com/OctoPrint/plugins.octoprint.org
 * Checkout to your local filesystem
 
@@ -79,7 +79,7 @@ Browser: http://localhost:4000
 
 * Create Merge Request
 
-# Important content of ```YourPlugin.md```
+## Important content of ```YourPlugin.md```
 ```
 compatibility:
   python: ">=2.7,<4"
@@ -88,3 +88,111 @@ compatibility:
   - 1.4.0
 ```
 
+# Release channels
+
+Offical documentation and usefull content:
+
+- https://github.com/cp2004/OctoPrint-Knowledge/blob/main/release-channels.md
+- https://docs.octoprint.org/en/master/bundledplugins/softwareupdate.html#
+- https://community.octoprint.org/t/mix-and-match-update-types/40177/5
+
+
+What options do we have:
+
+First: Versionnaming should be alligned to: https://www.python.org/dev/peps/pep-0440/#version-scheme
+
+- Release: ```1.2.3```
+- Pre-Release: ```1.2.3rc5```
+- Dev: ```1.2.3.dev6```
+
+Git:
+- branches
+- commit hash
+- tags
+  
+GitHub:
+- draft-release
+- pre-release
+- release
+
+Scenario:
+1.  release-channel (a.k.a. stable release)
+2.  pre-release channel
+3.  develop channels
+
+The default, for one release-channel looks like this:
+```python
+    ##~~ Softwareupdate hook
+    def get_update_information(self):
+        # Define the configuration for your plugin to use with the Software Update
+        # Plugin here. See https://docs.octoprint.org/en/master/bundledplugins/softwareupdate.html
+        # for details.
+        return {
+            "MaintenanceManager": {
+                "displayName": "MaintenanceManager Plugin",
+                "displayVersion": self._plugin_version,
+
+                # version check: github repository
+                "type": "github_release",
+                "user": "OllisGit",
+                "repo": "OctoPrint-MaintenanceManager",
+                "current": self._plugin_version,
+
+                # update method: pip
+                "pip": "https://github.com/OllisGit/OctoPrint-MaintenanceManager/archive/{target_version}.zip",
+            }
+        }
+```
+
+Using all three channels looks like this:
+```python
+    def get_update_information(self):
+        # Define the configuration for your plugin to use with the Software Update
+        # Plugin here. See https://github.com/foosel/OctoPrint/wiki/Plugin:-Software-Update
+        # for details.
+        return dict(
+            Playground=dict(
+                displayName="Playground Plugin",
+                displayVersion=self._plugin_version,
+
+                # version check: github repository
+                type="github_release",
+
+                user="OllisGit",
+                repo="OctoPrint-CICD_Playground",
+                current=self._plugin_version,
+
+                stable_branch=dict(
+                    name="Only Release",
+                    branch="master",
+                    comittish=["master"]
+                ),
+                prerelease_branches=[
+                    dict(
+                        name="Release & Candidate",
+                        branch="pre-release",
+                        comittish=["pre-release", "master"],
+                    ),
+                    dict(
+                        name="Release & Candidate & under development",
+                        branch="development",
+                        comittish=["development", "pre-release", "master"],
+                    )
+                ],
+
+                # update method: pip
+                pip="https://github.com/OllisGit/OctoPrint-CICD_Playground/releases/download/{target_version}/master.zip"
+            )
+        )
+```
+ATTENTION: Make sure that your release build (done by build-pipeline) also set the correct ```target_commitish```. 
+This must be the branch name. GitHub actions like ```actions/create-release@latest``` use SH1 instead and then the version check of octoprint is NOT WORKING!
+Could be verified via this REST-Call:
+```
+GET https://api.github.com/repos/OllisGit/OctoPrint-CICD_Playground/releases
+
+...
+    "tag_name": "1.0.2",
+    "target_commitish": "master",
+...    
+```
