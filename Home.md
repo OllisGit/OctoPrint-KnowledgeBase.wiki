@@ -13,7 +13,7 @@ This wiki covers the following topics (no special order):
 * [Read/Write Settings](ReadWriteSettings)
 * [Reset to default settings values](ResetDefaultSettings)
 * [Event System](EventSystem)
-* [Distribute Plugin](DistributePlugin)
+* [Distribute Plugin](DistributePlugin-and-Release-channels)
 * [Plugin Download Counter](DownloadCounter)
 * [OctoPrint Contribution](OctoPrint-Contribution)
 
