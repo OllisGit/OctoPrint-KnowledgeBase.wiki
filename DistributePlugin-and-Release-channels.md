@@ -174,7 +174,7 @@ Using all three channels looks like this:
                         comittish=["pre-release", "master"],
                     ),
                     dict(
-                        name="Release & Candidate & under development",
+                        name="Release & Candidate & in development",
                         branch="development",
                         comittish=["development", "pre-release", "master"],
                     )
@@ -185,6 +185,8 @@ Using all three channels looks like this:
             )
         )
 ```
+![OverviewExample](images/release-channel.png)
+
 ATTENTION: Make sure that your release build (done by build-pipeline) also set the correct ```target_commitish```. 
 This must be the branch name. GitHub actions like ```actions/create-release@latest``` use SH1 instead and then the version check of octoprint is NOT WORKING!
 Could be verified via this REST-Call:
