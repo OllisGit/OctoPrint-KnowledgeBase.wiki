@@ -1,6 +1,9 @@
 # Welcome to the OctoPrint-KnowledgeBase wiki!
 
 This wiki covers the following topics (no special order):
+## Other Knowledge Wiki's
+* [PreHook, Visioneer, Release-Channels, ...](https://github.com/cp2004/OctoPrint-Knowledge)
+
 ## OctoPrint
 * [Setup IDE](Setup-IDE)
 * [Create new Plugin](CreateNewPlugin) 
