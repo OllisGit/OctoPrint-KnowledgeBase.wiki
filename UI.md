@@ -519,8 +519,9 @@ def post_snapshot(self):
 
 	return flask.jsonify(started=True)
 ```
-# Usefull 3rd party libs
+# Usefull 3rd party libs and other Stuff
 * https://github.com/itsjavi/fontawesome-iconpicker
+* Ideas about structuring a Plugin-Settings page: https://plugins.octoprint.org/plugins/webhooks/
 
 # UI Libraries used by OctoPrint V1.3.10
 * [Bootstrap 2.3.2](https://getbootstrap.com/2.3.2/scaffolding.html#gridSystem)    
