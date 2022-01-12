@@ -530,3 +530,4 @@ def post_snapshot(self):
 * [Lodash 3.10.1](https://lodash.com/docs/3.10.1)
 * SockJS to 1.1.1
 * [PNotify 2.1.0](https://sciactive.com/pnotify/)
+* [Moment for Date/Time](https://momentjs.com/docs/#/parsing/)
