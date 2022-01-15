@@ -23,8 +23,13 @@ sudo service octoprint stop
 ```
 ### Start script
 ```
+sudo service octoprint stop
+
 cd /etc/systemd/system/
 sudo nano octoprint.service
+
+sudo systemctl daemon-reload
+sudo service octoprint start
 ```
 
 #Upload folder
