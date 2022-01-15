@@ -23,6 +23,7 @@ sudo service octoprint stop
 ```
 ### Start script
 ```
+cd /etc/systemd/system/
 sudo nano octoprint.service
 ```
 
