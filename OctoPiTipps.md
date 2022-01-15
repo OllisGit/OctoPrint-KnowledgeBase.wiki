@@ -20,8 +20,12 @@ sudo service octoprint restart
 sudo service octoprint stop
 
 ~/oprint/bin/octoprint server --debug
-
 ```
+### Start script
+```
+sudo nano octoprint.service
+```
+
 #Upload folder
 ```
 cd /home/pi/.octoprint/uploads
