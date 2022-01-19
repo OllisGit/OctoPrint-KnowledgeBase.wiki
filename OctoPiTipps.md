@@ -45,3 +45,74 @@ ps -ef | grep haproxy
 
 ps -ef | grep octoprint
 ```
+
+# Camera config
+Overall documentation:
+https://www.raspberrypi.com/documentation/computers/os.html#vcgencmd
+PiCam
+```
+> vcgencmd get_camera
+supported=1 detected=1
+```
+USB-Cam
+```
+ls  /dev/v4l/by-id/
+```
+
+# Setup RaspiCam and USB-Cam (endoscop)
+(based on https://community.octoprint.org/t/setting-up-multiple-webcams-in-octopi-the-right-way/32669)
+Following steps needed:
+- Connect RaspiCam and USB Cam to raspi
+- Start Raspi
+- At least one Cam should be visible in OctoPrint
+- Edit ```sudo /boot/octopi.txt``` switch from ```auto``` to ```raspi``` (leave other lines untouched, optimization could be done later)--> reboot
+- In OctoPrint the **RaspiCam** should be visible
+- Edit ```sudo /boot/octopi.txt``` switch from ```raspi``` to ```usb``` (leave other lines untouched, optimization could be done later)--> 
+- In OctoPrint the **USB-Cam** should be visible
+
+Now that we know that both cams could work in OctoPrint lest start configuring both cams
+
+OctoPi supports an infinite number of octopi.txt-style configuration files. They can be placed in /boot/octopi.conf.d/.
+
+Create the second one from the terminal:
+```
+cd /boot
+sudo mkdir octopi.conf.d
+sudo cp octopi.txt octopi.conf.d/webcam2.txt
+Now you should have two identical files, one at /boot/octopi.txt and one at
+/boot/octopi.conf.d/webcam2.txt.
+```
+
+- In the first config assign ```raspi``` 
+- In the second webcam2.txt change to ```usb``` and ```camera_http_options="-n -p 8081"``` this is the second port (first use 8080)
+
+Testing / Restart
+
+You can do a simple curl-call to identify if the camera (mjpg-streamer) is working 
+```
+curl http://127.0.0.1:8080
+<html>
+<head><title>mjpg_streamer test page</title></head>
+<body>
+<h1>Snapshot</h1>
+<p>Refresh the page to refresh the snapshot</p>
+<img src="./?action=snapshot" alt="Snapshot">
+<h1>Stream</h1>
+<img src="./?action=stream" alt="Stream">
+</body>
+</html>
+```
+If you do that with ```curl http://127.0.0.1:8081``` you will receive ```Failed to connect```, because you didn't restart the new configuration.
+
+Restart of the web cam
+```
+sudo service webcamd restart
+```
+Now test the curl for 8081 again and you should the the same HTML-page.
+
+MultiCam - Plugin
+
+In the second line enter:
+```
+USB 1 http://192.168.178.37:8081/?action=stream
+```
