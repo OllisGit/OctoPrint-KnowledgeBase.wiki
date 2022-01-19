@@ -81,10 +81,10 @@ cd /boot
 sudo mkdir octopi.conf.d
 sudo cp octopi.txt octopi.conf.d/webcam2.txt
 ```
-Now you should have two identical files, one at /boot/octopi.txt and one at
-/boot/octopi.conf.d/webcam2.txt.
+Now you should have two identical files, one at ```/boot/octopi.txt``` and one at
+```/boot/octopi.conf.d/webcam2.txt```.
 
-- In the first config assign ```raspi``` 
+- In the first file set ```raspi``` 
 - In the second webcam2.txt change to ```usb``` and ```camera_http_options="-n -p 8081"``` this is the second port (first use 8080)
 
 Testing / Restart
@@ -109,7 +109,7 @@ Restart of the web cam
 ```
 sudo service webcamd restart
 ```
-Now test the curl for 8081 again and you should the the same HTML-page.
+Now test with curl for 8081 again and you should the the same HTML-page.
 
 MultiCam - Plugin
 
