@@ -61,27 +61,28 @@ ls  /dev/v4l/by-id/
 
 # Setup RaspiCam and USB-Cam (endoscop)
 (based on https://community.octoprint.org/t/setting-up-multiple-webcams-in-octopi-the-right-way/32669)
+
 Following steps needed:
 - Connect RaspiCam and USB Cam to raspi
 - Start Raspi
 - At least one Cam should be visible in OctoPrint
 - Edit ```sudo /boot/octopi.txt``` switch from ```auto``` to ```raspi``` (leave other lines untouched, optimization could be done later)--> reboot
 - In OctoPrint the **RaspiCam** should be visible
-- Edit ```sudo /boot/octopi.txt``` switch from ```raspi``` to ```usb``` (leave other lines untouched, optimization could be done later)--> 
+- Edit ```sudo /boot/octopi.txt``` switch from ```raspi``` to ```usb``` (leave other lines untouched, optimization could be done later)--> reboot
 - In OctoPrint the **USB-Cam** should be visible
 
-Now that we know that both cams could work in OctoPrint lest start configuring both cams
+Now that we know that both cams could work in OctoPrint let's start configuring both cams
 
-OctoPi supports an infinite number of octopi.txt-style configuration files. They can be placed in /boot/octopi.conf.d/.
+OctoPi supports an infinite number of octopi.txt-style configuration files. They can be placed in ```/boot/octopi.conf.d/```.
 
 Create the second one from the terminal:
 ```
 cd /boot
 sudo mkdir octopi.conf.d
 sudo cp octopi.txt octopi.conf.d/webcam2.txt
+```
 Now you should have two identical files, one at /boot/octopi.txt and one at
 /boot/octopi.conf.d/webcam2.txt.
-```
 
 - In the first config assign ```raspi``` 
 - In the second webcam2.txt change to ```usb``` and ```camera_http_options="-n -p 8081"``` this is the second port (first use 8080)
