@@ -106,7 +106,7 @@ First: Versionnaming should be alligned to: https://www.python.org/dev/peps/pep-
 - Dev: ```1.2.3.dev6```
 
 Git:
-- branches
+- branche names: "master", "pre-release", "development"
 - commit hash
 - tags
   
@@ -116,9 +116,9 @@ GitHub:
 - release
 
 Scenario:
-1.  release-channel (a.k.a. stable release)
-2.  pre-release channel
-3.  develop channels
+1.  release-channel (a.k.a. stable release) -> branch: ```master```
+2.  pre-release channel -> branch: ```pre-release```
+3.  develop channels -> branch: ```development```
 
 The default, for one release-channel looks like this:
 ```python
