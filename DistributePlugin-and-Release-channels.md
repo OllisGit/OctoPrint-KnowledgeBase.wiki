@@ -106,11 +106,11 @@ First: Versionnaming should be alligned to: https://www.python.org/dev/peps/pep-
 - Dev: ```1.2.3.dev6```
 
 Git:
-- branche names: "master", "pre-release", "development"
+- branche names: ```master```, ```pre-release```, ```development```
 - commit hash
 - tags
   
-GitHub:
+GitHub release types:
 - draft-release
 - pre-release
 - release
