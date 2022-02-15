@@ -524,7 +524,7 @@ def post_snapshot(self):
 * Ideas about structuring a Plugin-Settings page: https://plugins.octoprint.org/plugins/webhooks/
 
 # UI Libraries used by OctoPrint V1.3.10
-* [Bootstrap 2.3.2](https://getbootstrap.com/2.3.2/scaffolding.html#gridSystem)    
+* [Bootstrap 2.3.2](https://getbootstrap.com/2.3.2/base-css.html)    
 * [Knockout 3.4.0](http://knockoutjs.com/)    
 * [Fontawsome 3.2](https://fontawesome.com/v3.2.1/examples/)
 * JQuery 2.2.4
