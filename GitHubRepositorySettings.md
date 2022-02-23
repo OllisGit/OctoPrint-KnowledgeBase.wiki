@@ -1,3 +1,10 @@
+## OctoPrint PluginManager-GitHub Rate-Limit
+
+https://community.octoprint.org/t/i-get-something-about-rate-limit-exceeded-when-trying-to-update-octoprint-or-plugins-help/33550
+
+---
+## Issue Labels
+
 If you want that each repository should use the same labels (name, color, description) for issue-tracking, you can install an app in you profile. 
 
 https://github.com/settings/installations/2162505
