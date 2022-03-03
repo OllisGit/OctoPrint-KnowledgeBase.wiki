@@ -65,7 +65,7 @@ Working dir:	$ProjectFileDir$
 https://docs.octoprint.org/en/master/development/virtual_printer.html
 ATTENTION: Virtual Printer Toolcount = 3
 
-edit in `config.yml` in OctoPi you can find the file here: ```/home/pi/.octoprint/config.yml```
+edit in `config.yaml` in OctoPi you can find the file here: ```/home/pi/.octoprint/config.yaml```
 
 # Settings only relevant for development
 devel:
@@ -81,7 +81,7 @@ devel:
 
 # Disable Safe-Mode
 
-edit in `config.yml`
+edit in `config.yaml`
 ```
 server:
     ignoreIncompleteStartup: true 
