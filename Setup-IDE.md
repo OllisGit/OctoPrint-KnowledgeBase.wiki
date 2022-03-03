@@ -65,8 +65,8 @@ Working dir:	$ProjectFileDir$
 https://docs.octoprint.org/en/master/development/virtual_printer.html
 ATTENTION: Virtual Printer Toolcount = 3
 
-edit in `config.yml`
-```
+edit in `config.yml` in OctoPi you can find the file here: ```/home/pi/.octoprint/config.yml```
+
 # Settings only relevant for development
 devel:
   virtualPrinter:
