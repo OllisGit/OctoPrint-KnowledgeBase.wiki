@@ -37,6 +37,15 @@ sudo service octoprint start
 cd /home/pi/.octoprint/uploads
 ```
 
+
+# Python location
+```
+cd /home/pi/oprint/bin
+
+./pip list
+```
+
+
 # Status
 ```
 netstat -tulpen
