@@ -19,7 +19,7 @@ Preconditions:
 	plugin_name [OctoPrint-Deleteafterprint]: DryRun
 	repo_name [OctoPrint-DeleteAfterPrint]:OctoPrint-DryRun
 	full_name [You]: OllisGit
-	email [you@example.com]:
+	email [you@example.com]: ollisgit@gmail.com
 	github_username [you]: OllisGit
 	plugin_version [0.1.0]: 1.0.0
 	plugin_description [TODO]: Execute printing without heating and extrusion
